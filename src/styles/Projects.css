@@ -1,0 +1,131 @@
+
+.projects-section {
+  background: #080b12;
+  color: #f4f5f6;
+  padding: 120px 8%;
+  min-height: 100vh;
+}
+
+.projects-heading {
+  margin-bottom: 65px;
+}
+
+.projects-heading > span {
+  color: #c5f467;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.projects-heading h2 {
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 600;
+  letter-spacing: -4px;
+  margin: 20px 0;
+}
+
+.projects-heading h2 em {
+  color: #c5f467;
+  font-style: normal;
+}
+
+.projects-heading p {
+  color: #9298a5;
+  font-size: 15px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: #10151e;
+  border: 1px solid #252c37;
+  border-radius: 16px;
+  padding: 35px;
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #c5f467;
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-top span {
+  color: #9298a5;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.project-top a {
+  color: #c5f467;
+}
+
+.project-card h3 {
+  font-size: 34px;
+  letter-spacing: -1px;
+  margin: 55px 0 15px;
+}
+
+.project-card > p {
+  color: #a1a7b2;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 25px 0;
+}
+
+.project-tech span {
+  border: 1px solid #303846;
+  border-radius: 30px;
+  padding: 7px 12px;
+  color: #c4c9d1;
+  font-size: 11px;
+}
+
+.project-link {
+  color: #c5f467;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin-top: auto;
+  width: fit-content;
+}
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 85px 6%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 25px;
+  }
+
+  .projects-heading h2 {
+    letter-spacing: -2px;
+  }
+}
